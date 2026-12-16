@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Building tools from Algeria. Privacy-first browser apps, AI products, and developer infrastructure.
+  Building tools from Algeria. Browser tools, AI products, and a job index.
 </p>
 
 <p align="center">
@@ -14,14 +14,27 @@
 
 ---
 
-I'm Saddek Renane, an independent developer based in Algeria. I build things that solve real problems I run into, mostly around privacy, local-first tools, and making tech work for languages and contexts that mainstream tools ignore.
+I'm Saddek Renane, an independent developer in Algeria. I build things I need myself: tools that keep your files on your device, and software that works in the languages people around me speak.
 
-Most of my work falls into three buckets:
+### In your browser, nothing uploaded
 
-**Browser tools and privacy stuff.** [To_olT](https://github.com/SaddexRnx/toolt) is 175 file tools running entirely in your browser, no uploads. [TabBankruptcy](https://github.com/SaddexRnx/tabbankruptcy) saves your tab chaos without sending data anywhere. [Reddit Power Toolkit](https://github.com/SaddexRnx/redditpt) adds local-first workflows for Reddit.
+| Project | What it does |
+| --- | --- |
+| [**To_olT**](https://github.com/SaddexRnx/toolt) | 175 file tools on one page: PDF, images, video, data and more |
+| [**ToolTik**](https://github.com/SaddexRnx/tooltik) | Prepares a video so TikTok keeps more of its detail |
+| [**TabBankruptcy**](https://github.com/SaddexRnx/tabbankruptcy) | Saves all your tabs as a session, closes them, brings them back |
+| [**Reddit Power Toolkit**](https://github.com/SaddexRnx/redditpt) | Makes long Reddit threads easier to read |
 
-**AI products.** [Plyrxio](https://github.com/SaddexRnx/Plyrxio) puts captions, translation, and video Q&A behind a one-line iframe. [KC](https://github.com/SaddexRnx/kchoupe) is a trilingual AI sales and support workspace built for North African commerce.
+### Products
 
-**Infrastructure.** [Algerian-wilayas](https://github.com/SaddexRnx/Algerian-wilayas) is open address data for all 69 wilayas, dairas, and 1,541 communes, with a React picker. [AI Tools Directory](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory) maps thousands of AI tools into a browsable catalog.
+| Project | What it does |
+| --- | --- |
+| [**Sift**](https://github.com/SaddexRnx/sift) | A job index you host yourself. It reads company career pages directly and folds the reposts |
+| [**Plyrxio**](https://github.com/SaddexRnx/Plyrxio) | A video player for any site that finds, translates and explains subtitles |
+| [**KC**](https://github.com/SaddexRnx/kchoupe) | One inbox for WhatsApp, Instagram, Messenger and Telegram shops, in Darija, French and English |
 
-If any of that sounds useful, the repos are all public. Reach me on [Telegram](https://t.me/Saddex_x) if you want to talk.
+### Data
+
+[**AI Tools Directory**](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory): about 3,200 AI tools, sorted by what they do.
+
+Want to build something, or found a bug? Write to me on [Telegram](https://t.me/Saddex_x).
