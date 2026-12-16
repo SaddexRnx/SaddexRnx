@@ -35,6 +35,6 @@ I'm Saddek Renane, an independent developer in Algeria. I build things I need my
 
 ### Data
 
-[**AI Tools Directory**](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory) · [open](https://aitools.sdxrnx.xyz): about 3,200 AI tools, sorted by what they do.
+[**AI Tools Directory**](https://github.com/SaddexRnx/sdxrnx-AI-Tools-Directory) · [open](https://aitools.sdxrnx.xyz): about 25,000 AI tools, sorted by what they do.
 
 Want to build something, or found a bug? Write to me on [Telegram](https://t.me/Saddex_x).
