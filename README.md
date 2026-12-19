@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Building tools from Algeria& Doha. Browser tools, AI products, and a job index.
+  Building tools from Algeria & Doha. Browser tools, AI products, and a job index.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ---
 
-I'm Saddek Renane, an independent developer in Algeria. I build things I need myself: tools that keep your files on your device, and software that works in the languages people around me speak.
+I'm Saddek Renane, an independent developer from Algeria living in Doha. I build things I need myself: tools that keep your files on your device, and software that works in the languages people around me speak.
 
 ### In your browser, nothing uploaded
 
