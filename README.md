@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  Building tools from Algeria. Browser tools, AI products, and a job index.
+  Building tools from Algeria& Doha. Browser tools, AI products, and a job index.
 </p>
 
 <p align="center">
